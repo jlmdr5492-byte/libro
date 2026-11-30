@@ -433,8 +433,8 @@ img.pic.dia-img-p { width: 48px; height: 48px; }
 .tr-cuenta { display: flex; flex-wrap: wrap; justify-content: center; gap: 2px; max-width: 250px; }
 .tr-mini { font-size: 1.35rem; line-height: 1.1; }
 img.pic.tr-mini { width: 26px; height: 26px; }
-.caa-grid.unir { grid-template-columns: repeat(auto-fill, minmax(70px, 1fr)); gap: 6px; }
-.caa.unir { min-height: 54px; font-size: 1.35rem; border-top-width: 4px; padding: 2px; }
+.caa-grid.unir { grid-template-columns: repeat(auto-fill, minmax(78px, 1fr)); gap: 6px; }
+.caa.unir { min-height: 54px; font-size: 1.15rem; border-top-width: 4px; padding: 2px; }
 .caa-chip.unir { font-size: 1.25rem; justify-content: center; min-height: 64px; }
 .hist-lista .caa { min-height: 140px; --c: #2F8F8A; }
 .hist-lista .caa .caa-img { font-size: 3.4rem; }
@@ -517,7 +517,8 @@ img.pic.tr-mini { width: 26px; height: 26px; }
 .opcion .escena .emoji { font-size: 2.5rem; }
 .opcion .escena img.pic, .cl-item img.pic, .par img.pic, .tr-ico img.pic { width: 1.15em; height: 1.15em; max-width: none; max-height: none; }
 .escena svg + .obj + svg { z-index: 2; }
-.unir { position: relative; width: 100%; max-width: 760px; display: flex; flex-direction: column; gap: clamp(80px, 18vh, 170px); touch-action: none; user-select: none; -webkit-user-select: none; padding: 6px 0; }
+/* Une las parejas board. Quiero decir also uses «unir» on its link words, so exclude those. */
+.unir:not(.caa):not(.caa-grid):not(.caa-chip) { position: relative; width: 100%; max-width: 760px; display: flex; flex-direction: column; gap: clamp(80px, 18vh, 170px); touch-action: none; user-select: none; -webkit-user-select: none; padding: 6px 0; }
 .unir .fila { display: flex; justify-content: space-around; gap: 10px; }
 .par { position: relative; z-index: 1; width: clamp(72px, 19vw, 130px); aspect-ratio: 1; background: var(--surface); border: 4px solid var(--line); border-radius: var(--radius); display: grid; place-items: center; padding: 0; touch-action: none; transition: border-color .25s, background .25s; }
 .par .ico { font-size: clamp(2.6rem, 7vw, 4rem); line-height: 1; display: grid; place-items: center; transition: filter .5s, opacity .5s; }
@@ -568,7 +569,7 @@ img.pic.tr-mini { width: 26px; height: 26px; }
   // ---------- Ajustes ----------
   // Valores que inyecta build.py: imágenes propias, modo demo, enlace de compra y app instalable.
   var IMGS = window.AJ_IMGS || {}, DEMO = window.AJ_DEMO === true, TIENDA = window.AJ_TIENDA || '';
-  var GRATIS = ['colores', 'emociones', 'animales', 'burbujas'], VERSION = '3.1';
+  var GRATIS = ['colores', 'emociones', 'animales', 'burbujas'], VERSION = '3.2';
   if (window.AJ_PWA && 'serviceWorker' in navigator && /^https?:/.test(location.protocol)) {
     try { navigator.serviceWorker.register('sw.js'); } catch (e) {}
   }
